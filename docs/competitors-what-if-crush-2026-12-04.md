@@ -197,6 +197,8 @@ The descriptions use the same clock line too: Zack's "30 days. 720 hours. Of Chl
 
 ## 7. Conflicts with our locked system: decisions for you
 
+> Crush stories are now a separate niche. The live list of conflicts, defaults and decisions is `yt/crush-clips/CONFLICTS.md` (C1–C9). The table below is the original 2026-12-04 snapshot.
+
 | # | Conflict | My recommendation | Your call |
 |---|---|---|---|
 | D1 | The Runner only has gi and toga variants. Crush stories happen in elevators, schools, buses. | Add a third wardrobe, **"Everyday"**: cream hoodie, dark jeans, **headband stays on**. Same face, same silhouette. | Approve the new variant? |
@@ -266,7 +268,9 @@ Rules: present tense, "you" throughout, average sentence ≤7 words, at least 40
 | 4 | **What If the LIGHTS Died on Your CRUSH?** (38) · 8 Hours in the Dark With Your CRUSH (35) · What If She Was Scared of the DARK? (35) | Campus blackout during finals. 8 hours in the library. | She studied there every night because you did. | 8 HOURS |
 | 5 | **Locked in the MUSEUM With Your CRUSH?** (37) · What If Your CRUSH Hid in the MUSEUM? (37) · 12 Hours. One Museum. Your CRUSH. (33) | A class trip. You both miss the closing call. 12 hours until the guard returns. | She knew the closing time and didn't move. | DON'T TOUCH |
 
-Next step for any of these: run `story-pipeline` on it, one story at a time, after decisions D1–D7.
+Next step for any of these: type `/crush` (skill `crush-story`). These 5 ideas and the 10 concepts from `yt/crush-clips/What If Channels crush analysis.html` are merged into one ranked list in `.agents/skills/crush-story/references/idea-bank.md`. The skill runs on the D1–D7 recommendations as defaults until you decide.
+
+**Companion file:** `yt/crush-clips/What If Channels crush analysis.html` covers the thumbnail system, premise machine, swim-video dissection and pre-publish checklist. Its beats and checklist are in `.agents/skills/crush-story/references/story-engine.md`.
 
 ---
 

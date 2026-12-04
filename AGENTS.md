@@ -122,6 +122,16 @@ already-published videos are cleaned up as a separate approved task, not silentl
     Chapters are written into story.md metadata packages and into any
     description update automatically — never left as manual later work.
 
+11. **Crush stories (added 2026-12-04):** "What If Your CRUSH ___?" second-person
+    romance/comedy stories run through the `crush-story` skill (`/crush`). It
+    shows 5 ideas, asks idea / portrait or landscape / duration, writes ONE
+    story to `yt/crush-clips/story/<slug>/story.md`, and stops for approval.
+    Nothing goes to `yt/crush-clips/clips/` before approval. Its open
+    decisions (Everyday Runner wardrobe, recurring crush design, palette,
+    pillar tag, 18+ characters) are listed in
+    `docs/competitors-what-if-crush-2026-12-04.md` §7 and run on defaults
+    until the user decides.
+
 **Length rule (set 2026-11-21):** the user sets the length in each chat; if not stated, a long video is about 5 min and a Short is 1–2 min. The per-pillar bands in §2 are defaults only.
 
 ## 5. Playlist map (created 2026-11-17, all public)
