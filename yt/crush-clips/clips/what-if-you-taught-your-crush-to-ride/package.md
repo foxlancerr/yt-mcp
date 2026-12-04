@@ -9,15 +9,15 @@
 
 ## Production checklist (each step waits for your yes)
 
-- [ ] 1. Cover: pick A, B or C (B needs C10 approval: it has no text)
-- [ ] 2. Scene images: 9 images from the scene prompts below (in-video palette: locked black/cream/red unless you change C3 for scenes)
+- [x] 1. Cover: **A chosen 2026-12-05** ("BEGINNER?!" / "TEACHER" arrow labels). Image not generated yet
+- [ ] 2. Scene images: 9 images from the scene prompts below (in-video palette: locked black/cream/red decided 2026-12-05)
 - [ ] 3. Voice: narration script below, one calm voice, ~150–155 wpm, pauses as marked
 - [ ] 4. Music + 3 SFX: royalty-free/licensed only, licence noted in `source.md`
 - [ ] 5. Edit: 10 s per scene, captions from the storyboard, export `final.mp4` 1080×1920
 - [ ] 6. `caption.md` from the metadata below; set `madeForKids` yourself
 - [ ] 7. Upload/schedule: only after an explicit yes (private + publishAt 20:00 UTC)
 
-Open decisions for this video: cover choice (C10) · in-video palette (C3 scenes) · madeForKids.
+Open decisions for this video: madeForKids. (C3 decided 2026-12-05: scenes keep the locked palette.)
 
 ## 3. Cover / thumbnail prompts (≤70 words each, 9:16) — v2, built on the competitors' devices
 
